@@ -8,11 +8,17 @@
 
     <title>Matomo Practice Website</title>
 
-    <!-- Matomo Tracking Code -->
+    <!-- ============================= -->
+    <!-- MATOMO ANALYTICS TRACKING     -->
+    <!-- ============================= -->
+
     <script>
         var _paq = window._paq = window._paq || [];
 
+        // Track page views
         _paq.push(['trackPageView']);
+
+        // Enable link tracking
         _paq.push(['enableLinkTracking']);
 
         (function() {
@@ -31,9 +37,16 @@
             s.parentNode.insertBefore(g, s);
         })();
     </script>
+
     <!-- End Matomo Tracking Code -->
 
+
+    <!-- ============================= -->
+    <!-- WEBSITE STYLING               -->
+    <!-- ============================= -->
+
     <style>
+
         body {
             font-family: Arial, sans-serif;
             margin: 0;
@@ -80,66 +93,146 @@
             padding: 15px;
             margin-top: 30px;
         }
+
     </style>
+
 </head>
 
+
 <body>
+
+    <!-- ============================= -->
+    <!-- WEBSITE HEADER                -->
+    <!-- ============================= -->
 
     <header>
         <h1>My First Website</h1>
         <p>Learning Matomo Analytics</p>
     </header>
 
+
     <main>
 
-        <!-- Home Section -->
+        <!-- ============================= -->
+        <!-- HOME SECTION                  -->
+        <!-- ============================= -->
+
         <div class="card">
+
             <h2>Welcome!</h2>
-            <p>This is my first website for practising Matomo.</p>
+
+            <p>
+                This is my first website for practising Matomo.
+            </p>
 
             <button onclick="showMessage()">
                 Click Me
             </button>
+
         </div>
 
-        <!-- About Section -->
+
+        <!-- ============================= -->
+        <!-- ABOUT SECTION                 -->
+        <!-- ============================= -->
+
         <div class="card">
+
             <h2>About Us</h2>
-            <p>Learning website analytics and user behaviour.</p>
+
+            <p>
+                Learning website analytics and user behaviour.
+            </p>
 
             <button onclick="showAbout()">
                 Learn More
             </button>
+
         </div>
 
-        <!-- Contact Section -->
+
+        <!-- ============================= -->
+        <!-- CONTACT SECTION               -->
+        <!-- ============================= -->
+
         <div class="card">
+
             <h2>Contact</h2>
-            <p>Explore our practice website.</p>
+
+            <p>
+                Explore our practice website.
+            </p>
 
             <button onclick="showContact()">
                 Contact Us
             </button>
+
         </div>
 
     </main>
 
+
+    <!-- ============================= -->
+    <!-- WEBSITE FOOTER                -->
+    <!-- ============================= -->
+
     <footer>
+
         <p>My Matomo Learning Project</p>
+
     </footer>
 
+
+    <!-- ============================= -->
+    <!-- JAVASCRIPT + MATOMO EVENTS    -->
+    <!-- ============================= -->
+
     <script>
+
+        // Event 1: Click Me Button
         function showMessage() {
+
+            // Send event to Matomo
+            _paq.push([
+                'trackEvent',
+                'Button',
+                'Click',
+                'Click Me'
+            ]);
+
             alert("You clicked the first button!");
         }
 
+
+        // Event 2: Learn More Button
         function showAbout() {
+
+            // Send event to Matomo
+            _paq.push([
+                'trackEvent',
+                'Button',
+                'Click',
+                'Learn More'
+            ]);
+
             alert("Welcome to the About section!");
         }
 
+
+        // Event 3: Contact Us Button
         function showContact() {
+
+            // Send event to Matomo
+            _paq.push([
+                'trackEvent',
+                'Button',
+                'Click',
+                'Contact Us'
+            ]);
+
             alert("Contact button clicked!");
         }
+
     </script>
 
 </body>
